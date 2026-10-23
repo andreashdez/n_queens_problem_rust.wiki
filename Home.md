@@ -12,6 +12,6 @@ This index links to the current guides so the Wiki and website stay in sync.
 - **[Tuning the solver](https://andreashdez.github.io/n_queens_problem_rust/tuning/)** — Choose parameters and run reproducible experiments across multiple seeds.
 - **[Benchmarks and profiling](https://andreashdez.github.io/n_queens_problem_rust/benchmarks/)** — Measured presets, reproducibility details, and phase-level profiling.
 - **[Library usage](https://andreashdez.github.io/n_queens_problem_rust/library/)** — Configure the Rust solver, collect progress, request cancellation, and inspect results.
-- **[Development](https://andreashdez.github.io/n_queens_problem_rust/development/)** — Run the Rust checks, build the web GUI, and work on the Astro documentation site.
+- **[Development](https://andreashdez.github.io/n_queens_problem_rust/development/)** — Run the Rust checks, build the web GUI, work on the Astro documentation site, and release the macOS app.
 
 [Source repository](https://github.com/andreashdez/n_queens_problem_rust)
